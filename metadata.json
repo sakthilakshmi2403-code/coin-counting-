@@ -1,0 +1,6 @@
+{
+  "name": "NumisVision — Coin Detection & Valuation",
+  "description": "Computer vision coin inspection system using noise-removal preprocessing, OpenCV circle and feature extraction, denomination classification, and Python monetary calculation.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
